@@ -1,4 +1,4 @@
-# Welcome to the tailforwindows wiki!
+# Welcome to the TailForWindows wiki!
 
 **Long maintenance at the moment** [Please read this (click)](https://github.com/tualatin/tailforwindows/wiki/Long-maintenance)
 
