@@ -13,3 +13,8 @@ A lot of bug fixes and improvements now included, but I decided, that I don't ma
 
 Cheers!
 
+## Update
+
+Tail4Windows got a new face! But users can switch between default window style and new window style. Take a look
+
+![Tail4Windows mondern window style](https://virtual-studios.de/tail4wnd/T4WFace.jpg)
