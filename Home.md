@@ -21,6 +21,6 @@
 * **T** | `Always on top on/off`
 * **F** | `Filter on/off`
 * **Ctrl+Alt+M** | `Minimize mainwindow`
-* **F3** | `Searching forward()`
+* **F3** | `Searching forward`
 * **MiddleMouse button over TailWindow** | `New tab windo`
 * **MiddleMouse button over TabHeader** | `Close tab window`
