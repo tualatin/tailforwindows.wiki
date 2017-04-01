@@ -1,8 +1,8 @@
 # Welcome to the Tail4Windows Wiki!
 
-### [Add custom patterns to Tail4Windows](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
+### [Add custom patterns](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
 
-### [Important short cuts](https://github.com/tualatin/tailforwindows/wiki#important-short-cuts)
+### [Short cuts](https://github.com/tualatin/tailforwindows/wiki#important-short-cuts)
 
 ### Pattern util
 
