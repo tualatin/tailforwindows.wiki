@@ -1,1 +1,0 @@
-The new release is out now! It was a long maintenance. The new version fix lot of problems, add some new features and improve the stability. Enjoy it and you are welcome to give me feedback.
