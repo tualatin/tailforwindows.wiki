@@ -18,7 +18,7 @@
 * **Ctrl+C** | `Copy line in TextEditor`
 * **Ctrl+T** | `New tab window`
 * **Ctrl+W** | `Close tab window`
-* **T**| `Always on top on/off`
+* **T** | `Always on top on/off`
 * **F** | `Filter on/off`
 * **Ctrl+Alt+M** | `Minimize mainwindow`
 * **F3** | `Searching forward()`
