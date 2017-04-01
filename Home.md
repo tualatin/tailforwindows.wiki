@@ -1,9 +1,13 @@
 # Welcome to the Tail4Windows Wiki!
 
+* ### [Patterns](https://github.com/tualatin/tailforwindows/wiki#pattern-util)
 * ### [Add custom patterns](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
+* ### [What is SmartWatch](https://github.com/tualatin/tailforwindows/wiki#smartwatch)
 * ### [Short cuts](https://github.com/tualatin/tailforwindows/wiki#important-short-cuts)
 
 ### Pattern util
+
+coming soon...
 
 ### Add custom patterns to Tail4Windows
 If you want to add your own place holder or regex item, you have to edit the file _DefaultPatterns.xml_. There you will find some predefined patterns. Look at the current structure of such an entry.
@@ -27,6 +31,8 @@ It is best to simply copy an existing entry and insert it into _DefaultPatterns.
 When you opens the FileManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
 
 ### SmartWatch
+
+coming soon...
 
 ### Important short cuts
 
