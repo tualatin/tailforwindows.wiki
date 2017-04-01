@@ -1,7 +1,7 @@
 # Welcome to the Tail4Windows Wiki!
 
-## Pattern util
+### Pattern util
 
-## Add custom patterns to Tail4Windows
+### Add custom patterns to Tail4Windows
 
-## SmartWatch
+### SmartWatch
