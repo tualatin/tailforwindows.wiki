@@ -5,7 +5,7 @@ The first version of Tail4Windows had the advantage of the FileManager. This all
 
 At first, create a new entry in FileManager, setup all settings you want. Now press the pattern button.
 
-![Tail4Windows FileManager](https://virtual-studios.de/tail4wnd/t4w_fm.jpg)
+![Tail4Windows FileManager](https://virtual-studios.de/tail4wnd/t4w_fm1.jpg)
 
 The define search pattern window comes up. Here you can define a static part and the dynamic part of the name of your log file.
 
