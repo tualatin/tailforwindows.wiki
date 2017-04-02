@@ -37,8 +37,7 @@ Some users wants to change the current log level of Tail4Windows. Open the file 
 
     <root>
       <level value="ALL" />
-      <!-- <appender-ref ref="DebugAppender" /> -->
-      <appender-ref ref="default-RollingFileAppender" />
+      ...
     </root>
 
 You can set the following log level
