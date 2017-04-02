@@ -47,7 +47,7 @@ When you opens the FileManager now and click pattern button, your new entry will
 
 ### SmartWatch
 
-![Tail4Windows extras](https://virtual-studios.de/tail4wnd/t4w_extras.jpg)
+![Tail4Windows extras](https://virtual-studios.de/tail4wnd/t4w_extras1.jpg)
 
 coming soon...
 
