@@ -36,7 +36,7 @@ Tail4Windows creates daily log files in folder **logs**. If an error occurred, p
 Some users wants to change the current log level of Tail4Windows. Open the file _log4net.xml_ in folder **Config**. The default log level is `INFO`, edit the following element
 
     <root>
-      <level value="ALL" />
+      <level value="INFO" />
       ...
     </root>
 
