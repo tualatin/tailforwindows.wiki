@@ -47,8 +47,9 @@ When you opens the FileManager now and click pattern button, your new entry will
 
 ### SmartWatch
 
-coming soon...
 ![Tail4Windows extras](https://virtual-studios.de/tail4wnd/t4w_extras.jpg)
+
+coming soon...
 
 ### Logging
 Tail4Windows creates daily log files in folder **logs**. If an error occurred, please send me the concerning log file, I will investigate the problem and fix it as soon as possible.
