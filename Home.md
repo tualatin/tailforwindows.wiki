@@ -1,9 +1,27 @@
 # Welcome to the Tail4Windows Wiki!
 
 ### Pattern util
+The first version of Tail4Windows had the advantage of the FileManager. This allowed any user to make arbitrary settings for log files. The disadvantage was that the FileManager did not work for dynamically created log files, for example files with a time stamp in the name. The new version of Tail4Windows confers this disadvantage!
 
-coming soon...
+At first, create a new entry in FileManager, setup all settings you want. Now press the pattern button.
 
+![Tail4Windows FileManager](https://virtual-studios.de/tail4wnd/t4w_fm.jpg)
+
+The define search pattern window comes up. Here you can define a static part and the dynamic part of the name of your log file.
+
+![Tail4Windows pattern util](https://virtual-studios.de/tail4wnd/t4w_pattern_wnd.jpg)
+
+To define the static part, press Add Part, select all parts you need with the mouse. The numbers in the left corner, shows you, how long is the static part. If you are finish, press OK.
+
+![Tail4Windows select part](https://virtual-studios.de/tail4wnd/t4w_select_part.jpg)
+
+In the result box, you get a preview of your work. Now add the dynamic part of the name of your log file. Press Add Pattern button. Here you can select a predefined pattern or you put your own pattern in the text box. If it is a Regex expression, please do not forget to confirm it! When you are finish, press OK.
+
+![Tail4Windows pattern](https://virtual-studios.de/tail4wnd/t4w_pattern.jpg)
+
+That's all, save your work and save all settings in FileManager. Now, Tail4Windows open always the right and current log file, also dynamically created files.
+
+**_Hint_**: When you have your own patterns, you can add it to Tail4Windows, see [Add custom patterns to Tail4Windows](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
 ### Add custom patterns to Tail4Windows
 If you want to add your own place holder or regex item, you have to edit the file _DefaultPatterns.xml_. There you will find some predefined patterns. Look at the current structure of such an entry.
 
@@ -30,7 +48,6 @@ When you opens the FileManager now and click pattern button, your new entry will
 coming soon...
 
 ### Logging
-
 Tail4Windows creates daily log files in folder **logs**. If an error occurred, please send me the concerning log file, I will investigate the problem and fix it as soon as possible.
 
 Some users wants to change the current log level of Tail4Windows. Open the file _log4net.xml_ in folder **Config**. The default log level is `INFO`, edit the following element
@@ -53,7 +70,6 @@ You can set the following log level
 **_Hint_**: Tail4Windows deletes all log files older than 5 days. At the moment this behaviour is static and not configurable.
 
 ### Important short cuts
-
 * **Ctrl+G** | `Go To Line` 
 * **Ctrl+F** | `Find what`
 * **Ctrl+O** | `Open file`
