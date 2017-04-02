@@ -21,6 +21,8 @@ In the result box, you get a preview of your work. Now add the dynamic part of t
 
 That's all, save your work and save all settings in FileManager. Now, Tail4Windows open always the right and current log file, also dynamically created files.
 
+![Tail4Windows pattern result](https://virtual-studios.de/tail4wnd/t4w_pattern_result.jpg)
+
 **_Hint_**: When you have your own patterns, you can add it to Tail4Windows, see [Add custom patterns to Tail4Windows](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
 ### Add custom patterns to Tail4Windows
 If you want to add your own place holder or regex item, you have to edit the file _DefaultPatterns.xml_. There you will find some predefined patterns. Look at the current structure of such an entry.
