@@ -29,6 +29,30 @@ When you opens the FileManager now and click pattern button, your new entry will
 
 coming soon...
 
+### Logging
+
+Tail4Windows creates daily log files in folder **logs**. If an error occurred, please send me the concerning log file, I will investigate the problem and fix it as soon as possible.
+
+Some users wants to change the current log level of Tail4Windows. Open the file _log4net.xml_ in folder **Config**. The default log level is `INFO`, edit the following element
+
+    <root>
+      <level value="ALL" />
+      <!-- <appender-ref ref="DebugAppender" /> -->
+      <appender-ref ref="default-RollingFileAppender" />
+    </root>
+
+You can set the following log level
+
+* ALL
+* DEBUG
+* INFO
+* WARN
+* ERROR
+* FATAL
+* OFF
+
+**_Hint_**: Tail4Windows deletes all log files older than 5 days. At the moment this behaviour is static and not configurable.
+
 ### Important short cuts
 
 * **Ctrl+G** | `Go To Line` 
