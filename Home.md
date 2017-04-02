@@ -19,7 +19,7 @@ In the result box, you get a preview of your work. Now add the dynamic part of t
 
 ![Tail4Windows pattern](https://virtual-studios.de/tail4wnd/t4w_pattern.jpg)
 
-That's all, save your work and save all settings in FileManager. Now, Tail4Windows open always the right and current log file, also dynamically created files.
+That's all, save your work and save all settings in FileManager. Please do not forgot to activate "_Use pattern_" in FileManager. Now, Tail4Windows open always the right and current log file, also dynamically created files.
 
 ![Tail4Windows pattern result](https://virtual-studios.de/tail4wnd/t4w_pattern_result.jpg)
 
