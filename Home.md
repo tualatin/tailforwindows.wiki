@@ -43,7 +43,7 @@ A Regex item:
 
 It is best to simply copy an existing entry and insert it into _DefaultPatterns.xml_. Change the new pattern with your custom settings, when you are finish save all changes!
 
-When you opens the FileManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
+When you open the FileManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
 
 ### SmartWatch
 ![Tail4Windows extras](https://virtual-studios.de/tail4wnd/t4w_extras1.jpg)
