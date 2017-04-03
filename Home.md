@@ -46,10 +46,12 @@ It is best to simply copy an existing entry and insert it into _DefaultPatterns.
 When you opens the FileManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
 
 ### SmartWatch
-
 ![Tail4Windows extras](https://virtual-studios.de/tail4wnd/t4w_extras1.jpg)
 
 coming soon...
+
+### Custom log line limit
+The new version of Tail4Windows support a limitation of log lines to be displayed. In the Extras tab of the Options dialog you can find this setting. In the UI the minimum number is 50.000 lines. If you want a custom value, close Tail4Windows and open the config file _TailForWin.exe.Config_. Edit option `<add key="LogLineLimit" value="-1" />`, insert a number you want, save the config file and start Tail4Windows again. That's it.
 
 ### Logging
 Tail4Windows creates daily log files in folder **logs**. If an error occurred, please send me the concerning log file, I will investigate the problem and fix it as soon as possible.
