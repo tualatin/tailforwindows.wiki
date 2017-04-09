@@ -2,6 +2,7 @@
 * ### [Add custom patterns](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
 * ### [What is SmartWatch](https://github.com/tualatin/tailforwindows/wiki#smartwatch)
 * ### [How to use Bookmarks](https://github.com/tualatin/tailforwindows/wiki#bookmarks)
+* ### [Selection with Tail4Windows](https://github.com/tualatin/tailforwindows/wiki#selection-mode)
 * ### [Max log lines](https://github.com/tualatin/tailforwindows/wiki#custom-log-line-limit)
 * ### [Logging of Tail4Windows](https://github.com/tualatin/tailforwindows/wiki#logging)
 * ### [Short cuts](https://github.com/tualatin/tailforwindows/wiki#important-short-cuts)
