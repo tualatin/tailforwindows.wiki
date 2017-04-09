@@ -67,13 +67,24 @@ To delete a Bookmark, click with the left mouse button on the Bookmark symbol. W
 
 To find a bookmarked log line, open the search window, CTRL+F _[see Shortcuts](https://github.com/tualatin/tailforwindows/wiki#important-short-cuts)_. Enable _search Bookmarks_, now you have two options
 * count all bookmarked log lines
-* find all bookmarked log lines (press F3 to jump to the next result)
+* find all bookmarked log lines (press **F3** to jump to the next result)
 
 ![Tail4Windows search bookmarks](https://virtual-studios.de/tail4wnd/t4w_searchbookmarks.jpg)
 
 ### Selection mode
+Tail4Windows know three different modes of selection:
+1. Single line
+2. Multi line
+3. Single word/sentence
 
-coming soon...
+To copy a whole single line, select a certain log line in Tail4Windows and copy the content into the clipboard of Windows, CTRL+C. 
+To copy the content of more lines into the clipboard, press the left mouse button and drag to the desire line. Tail4Windows show you a selection rectangle, when you are finish, release the mouse button and copy the content.
+
+![Tail4Windows multi selection](https://virtual-studios.de/tail4wnd/t4w_multiselection.jpg)
+
+When you are only interested on a single word or sentence, than double click into a log line. Tail4Windows change this line and you can mark single words or a sentence.
+
+![Tail4Windows single word/sentence selection](https://virtual-studios.de/tail4wnd/t4w_singleword.jpg)
 
 ### Custom log line limit
 The new version of Tail4Windows support a limitation of log lines to be displayed. In the Extras tab of the Options dialog you can find this setting. In the UI the minimum number is 50.000 lines. If you want a custom value, close Tail4Windows and open the config file _TailForWin.exe.Config_. Edit option `<add key="LogLineLimit" value="-1" />`, insert a number you want, save the config file and start Tail4Windows again. That's it.
