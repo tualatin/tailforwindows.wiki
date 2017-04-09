@@ -57,11 +57,11 @@ A Bookmark is like a marker. You can mark a certain log line, to find it easily 
 
 When you click with the left mouse button on the very left margin, you mark this log line with a Bookmark, see picture
 
-![Tail4Windows Bookmark](https://virtual-studios.de/tail4wnd/t4w_addbookmarks.jpg)
+![Tail4Windows Bookmark](https://virtual-studios.de/tail4wnd/t4w_addbookmarks1.jpg)
 
 To delete a Bookmark, click with the left mouse button on the Bookmark symbol. When you insert a lot of Bookmarks and you want all delete, press the right mouse button on a Bookmark symbol. A context menu will shown with _Delete all Bookmarks_.
 
-![Tail4Windows delete all Bookmarks](https://virtual-studios.de/tail4wnd/t4w_deletebookmarks.jpg)
+![Tail4Windows delete all Bookmarks](https://virtual-studios.de/tail4wnd/t4w_deletebookmarks1.jpg)
 
 **How to search/find a bookmarked log line**
 
