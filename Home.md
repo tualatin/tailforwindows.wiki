@@ -51,8 +51,25 @@ When you open the FileManager now and click pattern button, your new entry will 
 coming soon...
 
 ### Bookmarks
+A Bookmark is like a marker. You can mark a certain log line, to find it easily again.
 
-coming soon...
+**How to add/delete a Bookmark**
+
+When you click with the left mouse button on the very left margin, you mark this log line with a Bookmark, see picture
+
+![Tail4Windows Bookmark](https://virtual-studios.de/tail4wnd/t4w_addbookmarks.jpg)
+
+To delete a Bookmark, click with the left mouse button on the Bookmark symbol. When you insert a lot of Bookmarks and you want all delete, press the right mouse button on a Bookmark symbol. A context menu will shown with _Delete all Bookmarks_.
+
+![Tail4Windows delete all Bookmarks](https://virtual-studios.de/tail4wnd/t4w_deletebookmarks.jpg)
+
+**How to search/find a bookmarked log line**
+
+To find a bookmarked log line, open the search window, CTRL+F _[see Shortcuts](https://github.com/tualatin/tailforwindows/wiki#important-short-cuts)_. Enable _search Bookmarks_, now you have two options
+* count all bookmarked log lines
+* find all bookmarked log lines (press F3 to jump to the next result)
+
+![Tail4Windows search bookmarks](https://virtual-studios.de/tail4wnd/t4w_searchbookmarks.jpg)
 
 ### Selection mode
 
