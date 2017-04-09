@@ -77,7 +77,8 @@ Tail4Windows know three different modes of selection:
 2. Multi line
 3. Single word/sentence
 
-To copy a whole single line, select a certain log line in Tail4Windows and copy the content into the clipboard of Windows, CTRL+C. 
+To copy a whole single line, select a certain log line in Tail4Windows and copy the content into the clipboard of Windows, CTRL+C.
+
 To copy the content of more lines into the clipboard, press the left mouse button and drag to the desire line. Tail4Windows show you a selection rectangle, when you are finish, release the mouse button and copy the content.
 
 ![Tail4Windows multi selection](https://virtual-studios.de/tail4wnd/t4w_multiselection.jpg)
