@@ -50,6 +50,14 @@ When you open the FileManager now and click pattern button, your new entry will 
 
 coming soon...
 
+### Bookmarks
+
+coming soon...
+
+### Selection mode
+
+coming soon...
+
 ### Custom log line limit
 The new version of Tail4Windows support a limitation of log lines to be displayed. In the Extras tab of the Options dialog you can find this setting. In the UI the minimum number is 50.000 lines. If you want a custom value, close Tail4Windows and open the config file _TailForWin.exe.Config_. Edit option `<add key="LogLineLimit" value="-1" />`, insert a number you want, save the config file and start Tail4Windows again. That's it.
 
