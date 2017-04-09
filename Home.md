@@ -71,7 +71,7 @@ To find a bookmarked log line, open the search window, CTRL+F _[see Shortcuts](h
 
 ![Tail4Windows search bookmarks](https://virtual-studios.de/tail4wnd/t4w_searchbookmarks.jpg)
 
-### Selection mode
+### Selection modes
 Tail4Windows know three different modes of selection:
 1. Single line
 2. Multi line
