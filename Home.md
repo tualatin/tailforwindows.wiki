@@ -48,7 +48,7 @@ When you open the FileManager now and click pattern button, your new entry will 
 ### SmartWatch
 ![Tail4Windows extras](https://virtual-studios.de/tail4wnd/t4w_extras1.jpg)
 
-coming soon...
+SmartWatch is implemented and works like a charm. But at the moment I have no time to write a Wiki for this. Sorry, so it is coming soon...
 
 ### Bookmarks
 A Bookmark is like a marker. You can mark a certain log line, to find it easily again.
