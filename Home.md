@@ -11,6 +11,12 @@ The user can customize the header colors, when you hover over the header, it app
 
 <img src="https://virtual-studios.de/tail4wnd/t4w_custom_header.jpg" width="600">
 
+**Split window view**
+
+Tail4Windows offers you a splitview, in this view, you can investigate some log lines, the live scroll is deactivate in the upper window.
+
+<img src="https://virtual-studios.de/tail4wnd/t4w_splitscreen.jpg" width="600">
+
 ### Pattern util
 The first version of Tail4Windows had the advantage of the FileManager - now TailManager. This allowed any user to make arbitrary settings for log files. The disadvantage was that the FileManager did not work for dynamically created log files, for example files with a time stamp in the name. The new version of Tail4Windows confers this disadvantage!
 
