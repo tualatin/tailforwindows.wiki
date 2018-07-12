@@ -17,15 +17,14 @@ Tail4Windows offers you a splitview`*`, in this view, you can investigate some l
 
 <img src="https://virtual-studios.de/tail4wnd/t4w_splitscreen.jpg" width="600">
 
-`* From version 2.0!`
-
-### Reading the Windows event log
-
-Tail4Windows can read the Windows event log. Select a event category, click Ok and press the Play button. You can use all advantages of Tail4Windows - highlighting, filtering, searching and you can save all your settings.
+### Reading the Windows event log`*`
+Tail4Windows can read the Windows event log. Select a event category, click Ok and press the Start button. You can use all advantages of Tail4Windows - highlighting, filtering, searching and you can save all your settings.
 
 <img src="https://virtual-studios.de/tail4wnd/t4w_windows_events.jpg" width="600">
 
 **_Hint_**: When you start Tail4Windows with admin rights, Tail4Windows shows you all categories of the Windows events.
+
+`* From version 2.0!`
 
 ### Pattern util
 The first version of Tail4Windows had the advantage of the FileManager - now TailManager. This allowed any user to make arbitrary settings for log files. The disadvantage was that the FileManager did not work for dynamically created log files, for example files with a time stamp in the name. The new version of Tail4Windows confers this disadvantage!
@@ -49,14 +48,7 @@ That's all, save your work and save all settings in TailManager. Please do not f
 
 **_Hint_**: When you have your own patterns, you can add it to Tail4Windows, see [Add custom patterns to Tail4Windows](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
 ### Add custom patterns to Tail4Windows
-If you want to add your own place holder or regex item, you have to edit the file _DefaultPatterns.xml_. There you will find some predefined patterns. Look at the current structure of such an entry.
-
-A place holder item:
-
-    <Pattern>
-      <patternString>??-??-????</patternString>
-      <isRegex/>
-    </Pattern>
+If you want to add your own regex item, you have to edit the file _DefaultPatterns.xml_. There you will find some predefined patterns. Look at the current structure of such an entry.
 
 A Regex item:
 
@@ -67,7 +59,7 @@ A Regex item:
 
 It is best to simply copy an existing entry and insert it into _DefaultPatterns.xml_. Change the new pattern with your custom settings, when you are finish save all changes!
 
-When you open the FileManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
+When you open the TailManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
 
 ### SmartWatch
 <img src="https://virtual-studios.de/tail4wnd/t4w_smartwatch.jpg" width="500">
