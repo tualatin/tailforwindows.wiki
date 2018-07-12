@@ -19,6 +19,14 @@ Tail4Windows offers you a splitview`*`, in this view, you can investigate some l
 
 `* From version 2.0!`
 
+### Reading the Windows event log
+
+Tail4Windows can read the Windows event log. Select a event category, click Ok and press the Play button. You can use all advantages of Tail4Windows - highlighting, filtering, searching and you can save all your settings.
+
+<img src="https://virtual-studios.de/tail4wnd/t4w_windows_events.jpg" width="600">
+
+**_Hint_**: When you start Tail4Windows with admin rights, Tail4Windows shows you all categories of the Windows events.
+
 ### Pattern util
 The first version of Tail4Windows had the advantage of the FileManager - now TailManager. This allowed any user to make arbitrary settings for log files. The disadvantage was that the FileManager did not work for dynamically created log files, for example files with a time stamp in the name. The new version of Tail4Windows confers this disadvantage!
 
