@@ -1,21 +1,23 @@
 # Welcome to the Tail4Windows Wiki!
 
 ### Settings
-The settings you can find in the system menu or in the Tail4Windows title bar. Take a look.
+The settings you can find in the system menu`*` or in the Tail4Windows title bar`*`. Take a look.
 
 <img src="https://virtual-studios.de/tail4wnd/t4w_settings_location.jpg" width="600">
 
 **Custom header color**
 
-The user can customize the header colors, when you hover over the header, it appears a color button. Click this button and a color picker will appear.
+The user can customize the header colors`*`, when you hover over the header, it appears a color button. Click this button and a color picker will appear.
 
 <img src="https://virtual-studios.de/tail4wnd/t4w_custom_header.jpg" width="600">
 
 **Split window view**
 
-Tail4Windows offers you a splitview, in this view, you can investigate some log lines, the live scroll is deactivate in the upper window.
+Tail4Windows offers you a splitview`*`, in this view, you can investigate some log lines, the live scroll is deactivate in the upper window.
 
 <img src="https://virtual-studios.de/tail4wnd/t4w_splitscreen.jpg" width="600">
+
+`* From version 2.0!`
 
 ### Pattern util
 The first version of Tail4Windows had the advantage of the FileManager - now TailManager. This allowed any user to make arbitrary settings for log files. The disadvantage was that the FileManager did not work for dynamically created log files, for example files with a time stamp in the name. The new version of Tail4Windows confers this disadvantage!
