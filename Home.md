@@ -123,19 +123,26 @@ You can set the following log level
 **_Hint_**: Tail4Windows deletes all log files older than 5 days. At the moment this behaviour is static and not configurable.
 
 ### Important short cuts
-* **Ctrl+G** | `Go To Line` 
-* **Ctrl+F** | `Find what`
-* **Ctrl+O** | `Open file`
-* **Ctrl+M** | `Open FileManager`
-* **Ctrl+E** |`Clear TextEditor window`
-* **Ctrl+R** | `Start tail`
-* **Ctrl+S** | `Stop tail`
-* **Ctrl+C** | `Copy line in TextEditor`
-* **Ctrl+T** | `New tab window`
-* **Ctrl+W** | `Close tab window`
-* **T** | `Always on top on/off`
-* **F** | `Filter on/off`
-* **Ctrl+Alt+M** | `Minimize mainwindow`
-* **F3** | `Searching forward`
-* **MiddleMouse button over TailWindow** | `New tab windo`
-* **MiddleMouse button over TabHeader** | `Close tab window`
+* **Ctrl+G**                              `Go To Line`
+* **Ctrl+F**                              `Find what`
+* **Ctrl+Alt+F**                          `Find what result`
+* **Ctrl+O**                              `Open file`
+* **Ctrl+Alt+O**                          `Open Windows event window`
+* **Ctrl+M**                              `Open TailManager`
+* **Ctrl+Shift+F**                        `Open Filter/HighlightManager`
+* **Ctrl+N**                              `Quick add`
+* **Ctrl+E**                              `Clear TextEditor window`
+* **Ctrl+R**                              `Start tail`
+* **Ctrl+U**                              `Stop tail`
+* **Ctrl+C**                              `Copy line in TextEditor`
+* **Ctrl+T**                              `New tab window`
+* **Ctrl+W**                              `Close tab window`
+* **Ctrl+S**                              `Quick save`
+* **Alt+T**                               `Always on top on/off`
+* **Alt+F**                               `Filter/Highlight on/off`
+* **Ctrl+Alt+M**                          `Minimize mainwindow`
+* **F3**                                  `Searching forward`
+* **Alt+A**                               `Open font settings`
+* **Ctrl+Q**                              `Focus quick search`
+* **MiddleMouse button over TailWindow**  `New tab window`
+* **MiddleMouse button over TabHeader**   `Close tab window`
