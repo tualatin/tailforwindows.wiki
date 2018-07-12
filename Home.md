@@ -54,7 +54,7 @@ It is best to simply copy an existing entry and insert it into _DefaultPatterns.
 When you open the FileManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
 
 ### SmartWatch
-<img src="https://virtual-studios.de/tail4wnd/t4w_smartwatch.jpg" width="400">
+<img src="https://virtual-studios.de/tail4wnd/t4w_smartwatch.jpg" width="500">
 
 SmartWatch is implemented and works like a charm. But at the moment I have no time to write a Wiki for this. Sorry, so it is coming soon...
 
