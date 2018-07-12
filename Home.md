@@ -1,27 +1,35 @@
 # Welcome to the Tail4Windows Wiki!
 
+### Settings
+The settings you can find in the system menu or in the Tail4Windows title bar. Take a look.
+
+<img src="https://virtual-studios.de/tail4wnd/t4w_settings_location.jpg" width="600">
+
+**Custom header color**
+
+The user can customize the header colors, when you hover over the header, it appears a color button. Click this button and a color picker will appear.
+
+<img src="https://virtual-studios.de/tail4wnd/t4w_custom_header.jpg" width="600">
+
 ### Pattern util
-The first version of Tail4Windows had the advantage of the FileManager. This allowed any user to make arbitrary settings for log files. The disadvantage was that the FileManager did not work for dynamically created log files, for example files with a time stamp in the name. The new version of Tail4Windows confers this disadvantage!
+The first version of Tail4Windows had the advantage of the FileManager - now TailManager. This allowed any user to make arbitrary settings for log files. The disadvantage was that the FileManager did not work for dynamically created log files, for example files with a time stamp in the name. The new version of Tail4Windows confers this disadvantage!
 
-At first, create a new entry in FileManager, setup all settings you want. Now press the pattern button.
+At first, create a new entry in TailManager, setup all settings you want. Now press the pattern button.
 
-![Tail4Windows FileManager](https://virtual-studios.de/tail4wnd/t4w_fm1.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_tailmanager.jpg" width="600">
 
-The define search pattern window comes up. Here you can define a static part and the dynamic part of the name of your log file.
+The pattern util pops up. Here you can define a static part and the dynamic part of the name of your log file. Tail4Windows supports wildcards and regex pattern.
 
-![Tail4Windows pattern util](https://virtual-studios.de/tail4wnd/t4w_pattern_wnd.jpg)
+![Tail4Windows pattern util regex](https://virtual-studios.de/tail4wnd/t4w_pattern_regex.jpg)
+![Tail4Windows pattern util wildcard](https://virtual-studios.de/tail4wnd/t4w_pattern_wildcard.jpg)
 
-To define the static part, press Add Part, select all parts you need with the mouse. The numbers in the left corner, shows you, how long is the static part. If you are finish, press OK.
+If you have enabled regex, Tail4Windows offers you a regex help util, click with Mouse to a any position, open the regex help and select a pattern you want. Tail4Windows insert the selected pattern, after that you can modify it.
 
-![Tail4Windows select part](https://virtual-studios.de/tail4wnd/t4w_select_part.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_regex_help.jpg" width="420">
 
-In the result box, you get a preview of your work. Now add the dynamic part of the name of your log file. Press Add Pattern button. Here you can select a predefined pattern or you put your own pattern in the text box. If it is a Regex expression, please do not forget to confirm it! When you are finish, press OK.
+When you are finish, press OK.
 
-![Tail4Windows pattern](https://virtual-studios.de/tail4wnd/t4w_pattern.jpg)
-
-That's all, save your work and save all settings in FileManager. Please do not forget to activate "_Use pattern_" in FileManager. Now, Tail4Windows open always the right and current log file, also dynamically created files.
-
-![Tail4Windows pattern result](https://virtual-studios.de/tail4wnd/t4w_pattern_result.jpg)
+That's all, save your work and save all settings in TailManager. Please do not forget to activate "_Use pattern_" in TailManager. Now, Tail4Windows open always the right and current log file, also dynamically created files.
 
 **_Hint_**: When you have your own patterns, you can add it to Tail4Windows, see [Add custom patterns to Tail4Windows](https://github.com/tualatin/tailforwindows/wiki#add-custom-patterns-to-tail4windows)
 ### Add custom patterns to Tail4Windows
@@ -46,7 +54,7 @@ It is best to simply copy an existing entry and insert it into _DefaultPatterns.
 When you open the FileManager now and click pattern button, your new entry will shown in the pattern list. You can also change the order of the patterns.
 
 ### SmartWatch
-![Tail4Windows extras](https://virtual-studios.de/tail4wnd/t4w_extras1.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_smartwatch.jpg" width="400">
 
 SmartWatch is implemented and works like a charm. But at the moment I have no time to write a Wiki for this. Sorry, so it is coming soon...
 
@@ -57,11 +65,11 @@ A Bookmark is like a marker. You can mark a certain log line, to find it easily 
 
 When you click with the left mouse button on the very left margin, you mark this log line with a Bookmark, see picture
 
-![Tail4Windows Bookmark](https://virtual-studios.de/tail4wnd/t4w_addbookmarks1.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_create_bookmark.jpg" width="600">
 
 To delete a Bookmark, click with the left mouse button on the Bookmark symbol. When you insert a lot of Bookmarks and you want all delete, press the right mouse button on a Bookmark symbol. A context menu will shown with _Delete all Bookmarks_.
 
-![Tail4Windows delete all Bookmarks](https://virtual-studios.de/tail4wnd/t4w_deletebookmarks1.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_delete_bookmark.jpg" width="600">
 
 **How to search/find a bookmarked log line**
 
@@ -69,7 +77,7 @@ To find a bookmarked log line, open the search window, CTRL+F _[see Shortcuts](h
 * count all bookmarked log lines
 * find all bookmarked log lines (press **F3** to jump to the next result)
 
-![Tail4Windows search bookmarks](https://virtual-studios.de/tail4wnd/t4w_searchbookmarks.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_findwhat_bookmark.jpg" width="650">
 
 ### Selection modes
 Tail4Windows know three different modes of selection:
@@ -81,14 +89,14 @@ To copy a whole single line, select a certain log line in Tail4Windows and copy 
 
 To copy the content of more lines into the clipboard, press the left mouse button and drag to the desire line. Tail4Windows show you a selection rectangle, when you are finish, release the mouse button and copy the content.
 
-![Tail4Windows multi selection](https://virtual-studios.de/tail4wnd/t4w_multiselection.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_multiselect.jpg" width="600">
 
 When you are only interested on a single word or sentence, than double click into a log line. Tail4Windows change this line and you can mark single words or a sentence.
 
-![Tail4Windows single word/sentence selection](https://virtual-studios.de/tail4wnd/t4w_singleword.jpg)
+<img src="https://virtual-studios.de/tail4wnd/t4w_word_select.jpg" width="600">
 
 ### Custom log line limit
-The new version of Tail4Windows support a limitation of log lines to be displayed. In the Extras tab of the Options dialog you can find this setting. In the UI the minimum number is 50.000 lines. If you want a custom value, close Tail4Windows and open the config file _TailForWin.exe.Config_. Edit option `<add key="LogLineLimit" value="-1" />`, insert a number you want, save the config file and start Tail4Windows again. That's it.
+The new version of Tail4Windows support a limitation of log lines to be displayed. In the Extras tab of the Options dialog you can find this setting. In the UI the minimum number is 50.000 lines. If you want a custom value, close Tail4Windows and open the config file _T4W.exe.Config_. Edit option `<add key="LogLineLimit" value="-1" />`, insert a number you want, save the config file and start Tail4Windows again. That's it.
 
 **_Hint_**: _-1_ means a unlimited display of log lines.
 
