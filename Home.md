@@ -131,6 +131,7 @@ You can set the following log level
 **_Hint_**: Tail4Windows deletes all log files older than 5 days. At the moment this behaviour is static and not configurable.
 
 ### Important short cuts
+* **F1**                                  `Help`
 * **Ctrl+G**                              `Go To Line`
 * **Ctrl+F**                              `Find what`
 * **Ctrl+Alt+F**                          `Find what result`
@@ -154,3 +155,4 @@ You can set the following log level
 * **Ctrl+Q**                              `Focus quick search`
 * **MiddleMouse button over TailWindow**  `New tab window`
 * **MiddleMouse button over TabHeader**   `Close tab window`
+* **Ctrl+Alt+T**                          `Show extended toolbar in Splitview`
