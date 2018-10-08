@@ -19,7 +19,7 @@ Tail4Windows offers you a splitview`*`, in this view, you can investigate some l
 
 **Switch app mode**
 
-Since version 2.2, Tail4Windows supports two modes
+Since version 2.2 Tail4Windows supports two modes
 * User mode
 * Portable mode
 
