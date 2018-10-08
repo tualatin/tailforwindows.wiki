@@ -17,6 +17,41 @@ Tail4Windows offers you a splitview`*`, in this view, you can investigate some l
 
 <img src="https://virtual-studios.de/tail4wnd/t4w_splitscreen.jpg" width="600">
 
+**Switch app mode**
+
+Since version 2.2, Tail4Windows supports two modes
+* User mode
+* Portable mode
+
+In user mode, Tail4Windows saves all settings in the roaming folder of current Windows user. If the portable mode is active, Tail4Windows saves all settings in current Application folder. You can switch between this two modes, when you edit the main config file of Tail4Windows (`T4W.exe.config`). Change the value **_Portable_** to **True**, if you wish, Tail4Windows should run in portable mode. When you want switch back to user mode, change the value **_Portable_** to **False**.
+Tail4Windows shows you the current mode in the StatusBar.
+
+<img src="https://virtual-studios.de/tail4wnd/t4w_userprofile.jpg">
+
+User mode
+
+<img src="https://virtual-studios.de/tail4wnd/t4w_portable.jpg">
+
+Portable mode
+
+***
+
+_Convert a profile_
+
+If you have a **roaming profile** and you want run Tail4Windows in portable mode, you can convert your current profile:
+1. Open the command line tool
+2. Go to Tail4Windows Application folder
+3. Call the following command: `T4W.exe /convert local`
+4. Change the main config file: `<add key="Portable" value="True" />`
+5. Start Tail4Windows
+
+If you have a **local profile** and you want run Tail4Windows in user mode, you can convert your local profile:
+1. Open the command line tool
+2. Go to Tail4Windows Application folder
+3. Call the following command: `T4W.exe /convert roaming`
+4. Change the main config file: `<add key="Portable" value="False" />`
+5. Start Tail4Windows
+
 ### Reading the Windows event log`*`
 Tail4Windows can read the Windows event log. Select a event category, click Ok and press the Start button. You can use all advantages of Tail4Windows - highlighting, filtering, searching and you can save all your settings.
 
