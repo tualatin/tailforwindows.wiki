@@ -186,6 +186,7 @@ You can set the following log level
 * **Alt+F**                               `Filter/Highlight on/off`
 * **Ctrl+Alt+M**                          `Minimize mainwindow`
 * **F3**                                  `Searching forward`
+* **F5**                                  `Refresh statistics`
 * **Alt+A**                               `Open font settings`
 * **Ctrl+Q**                              `Focus quick search`
 * **MiddleMouse button over TailWindow**  `New tab window`
